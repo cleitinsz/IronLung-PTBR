@@ -1,0 +1,40 @@
+{
+  "PRESS ANY KEY TO CONTINUE": "PRESSIONE QUALQUER TECLA PARA CONTINUAR",
+
+  "Decades ago, every known star and habitable planet vanished, leaving only those who were on space stations or starships.  This event became known as The Quiet Rapture.  \r\n\r\nWith supplies dwindling and infrastructure crumbling, survivors are searching for any trace of natural resources in a universe of barren moons, lit by the ghostlight of vanished stars.\r\n\r\nOne such moon holds a strange anomaly: an ocean of blood.  You are a convict, tasked with exploring this anomaly, in a makeshift submarine nicknamed The Iron Lung.  It was not designed for this depth, so you will be welded inside and the forward window will be closed.\n\nThere was no time for training. \r\n\r\nIf successful, you earn your freedom.": 
+  "Décadas atrás, todas as estrelas conhecidas e planetas habitáveis desapareceram, deixando apenas aqueles que estavam em estações espaciais ou naves estelares. Esse evento ficou conhecido como o Silencioso Arrebatamento.\n\nCom os suprimentos se esgotando e a infraestrutura em colapso, os sobreviventes buscam qualquer vestígio de recursos naturais em um universo de luas estéreis, iluminadas pela luz fantasmagórica de estrelas extintas.\n\nUma dessas luas abriga uma estranha anomalia: um oceano de sangue. Você é um condenado, encarregado de explorar essa anomalia em um submarino improvisado apelidado de Iron Lung. Ele não foi projetado para tamanha profundidade, então você será soldado dentro dele e a janela frontal será selada.\n\nNão houve tempo para treinamento.\n\nSe for bem-sucedido, você conquistará sua liberdade.",
+
+  "Hover mouse over nodes for more information": "Passe o mouse sobre os nós para mais informações",
+
+  "A Game by David Szymanski": "Um jogo de David Szymanski",
+  "A game by David Szymanski": "Um jogo de David Szymanski",
+
+  "Two weeks ago, we conducted an exploration of moon AT-5 for the first time since The Quiet Rapture, leading to the discovery of a fourth Blood Ocean.  A trench beneath the ocean's surface has several points of interest.\r\n\nYour task is to photograph these points of interest with the SM13's forward camera.  Photos must be taken within 2 units of the specified position and 10 degrees of the specified angle.  You can also use the camera to help with navigation.  Only photos taken at the specified points of interest will be saved.  \r\n\r\nSince you can't navigate by sight, pay attention to your coordinates and consult the map.  The proximity indicators next to the sub controls will trigger if you're getting close to an obstacle.\r\n\r\nGood luck.": 
+  "Há duas semanas, realizamos uma exploração da lua AT-5 pela primeira vez desde o Silencioso Arrebatamento, levando à descoberta de um quarto Oceano de Sangue. Um fosso abaixo da superfície do oceano contém vários pontos de interesse.\n\nSua tarefa é fotografar esses pontos de interesse com a câmera frontal do SM13. As fotos devem ser tiradas a até 2 unidades da posição especificada e dentro de um ângulo de 10 graus do indicado. Você também pode usar a câmera para auxiliar na navegação. Apenas fotos tiradas nos pontos de interesse especificados serão salvas.\n\nComo você não pode navegar pela visão, preste atenção às suas coordenadas e consulte o mapa. Os indicadores de proximidade ao lado dos controles do submarino serão acionados se você estiver se aproximando de um obstáculo.\n\nBoa sorte.",
+
+  "The expedition ultimately raised more questions than answers.  Satellite images showed pieces of the SM13 scattered all over the bottom of the trench, as though it had been torn apart by some huge beast.  \n\nThe wreckage cannot be reached at this time.  No photographs have been recovered.\n\r\nThe stars shine pale as bones  \nThe moon is a lifeless corpse, its ocean a gaping wound  \nThe universe... what's left of it... is dying.\n\r\nBut somewhere in the void, there must be hope...   ": 
+  "A expedição acabou levantando mais perguntas do que respostas. Imagens de satélite mostraram pedaços do SM13 espalhados por todo o fundo do fosso, como se tivesse sido despedaçado por alguma criatura colossal.\n\nNo momento, os destroços não podem ser alcançados. Nenhuma fotografia foi recuperada.\n\nAs estrelas brilham pálidas como ossos\nA lua é um cadáver sem vida, seu oceano uma ferida aberta\nO universo... o que restou dele... está morrendo.\n\nMas em algum lugar do vazio, ainda deve haver esperança...",
+
+  "Created in Unity 2021": "Criado na Unity 2021",
+  "Y": "Y",
+
+  "Saving Progress...": "Salvando progresso...",
+
+  "[W,A,D,S] move\n[MOUSE1] interact\n[TAB] map\n[B] briefing":
+  "[W,A,D,S] mover\n[MOUSE1] interagir\n[TAB] mapa\n[B] instruções",
+
+  "Quit game (y,n)?": "Sair do jogo (y,n)?",
+
+  "Social Media": "Redes Sociais",
+  "Sensitivity": "Sensibilidade",
+  "Settings": "Configurações",
+  "Cancel": "Cancelar",
+  "Quit": "Sair",
+  "New": "Novo Jogo",
+  "Fullscreen": "Tela Cheia",
+  "Invert Y": "Inverter Y",
+  "Continue": "Continuar",
+  "Resolution": "Resolução",
+  "More Games": "Mais Jogos",
+  "Apply": "Aplicar"
+}
